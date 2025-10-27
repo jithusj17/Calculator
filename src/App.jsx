@@ -1,10 +1,11 @@
 import React from 'react'
-import Calc from './Calc/Calc'
+
+import Calculator from './Calc/Calculator'
 
 const App = () => {
   return (
     <div>
-      <Calc />
+      < Calculator />
     </div>
   )
 }
